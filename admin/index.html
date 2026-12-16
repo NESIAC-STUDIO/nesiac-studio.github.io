@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NESIAC 프로젝트 관리</title>
+<link rel="icon" href="../img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;1,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--p:#0e0e0e;--line:#2a2a2a;--ink:#f2f2f2;--mute:#9a9a9a;--acc:#2cccd3;--bad:#ff6b5b;--f:"Chakra Petch",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--f)}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:12px max(3vw,16px);background:#000e;border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+header img{height:18px}
+header h1{font:italic 700 20px var(--f);margin:0 auto 0 12px}
+main{max-width:1200px;margin:0 auto;padding:24px max(3vw,16px) 80px}
+button,.btn{font:600 15px var(--f);min-height:40px;padding:0 16px;border:1px solid #3a3a3a;background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button:hover{border-color:var(--acc);color:var(--acc)}
+button.pri{background:var(--acc);border-color:var(--acc);color:#000}
+button.pri:hover{color:#000;filter:brightness(1.1)}
+button:disabled{opacity:.4;cursor:default}
+button.sm{min-height:34px;padding:0 10px;font-size:14px}
+button.del:hover{border-color:var(--bad);color:var(--bad)}
+input,textarea,select{font:16px var(--f);background:#111;color:var(--ink);border:1px solid #3a3a3a;padding:8px 10px;width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.panel{background:var(--p);border:1px solid var(--line);padding:20px;margin-bottom:20px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.row>label{flex:1 1 220px}
+.msg{padding:10px 14px;margin-bottom:16px;border-left:3px solid var(--acc);background:#0c1a1b}
+.msg.err{border-color:var(--bad);background:#1d0e0c}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.tools input{flex:1 1 220px;width:auto}
+.tools select{width:auto}
+.dirty{color:var(--acc);font-weight:600}
+.list{display:grid;gap:8px}
+.it{display:grid;grid-template-columns:128px minmax(0,1fr) auto;gap:14px;align-items:center;padding:8px;background:var(--p);border:1px solid var(--line)}
+.it.hid{opacity:.5}
+.it img,.it .ph{width:128px;aspect-ratio:16/9;object-fit:cover;background:repeating-linear-gradient(-56deg,#161616 0 10px,#0b0b0b 10px 20px)}
+.it b{display:block;font-size:16px}
+.it small{color:var(--mute);font-size:13px}
+.tag{display:inline-block;font-size:12px;padding:1px 6px;border:1px solid #3a3a3a;margin:4px 4px 0 0;color:var(--mute)}
+.tag.f{border-color:var(--acc);color:var(--acc)}
+.tag.w{border-color:var(--bad);color:var(--bad)}
+.acts{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+@media(max-width:700px){.it{grid-template-columns:96px minmax(0,1fr)}.it img,.it .ph{width:96px}.acts{grid-column:1/-1;justify-content:flex-start}}
+dialog{border:1px solid var(--line);background:var(--p);color:var(--ink);padding:0;width:min(760px,96vw);max-height:94svh}
+dialog::backdrop{background:#000c}
+dialog form{padding:22px;display:grid;gap:14px}
+dialog h2{margin:0;font:italic 700 24px var(--f)}
+.prev{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;align-items:center}
+.prev img,.prev .ph{width:200px;aspect-ratio:16/9;object-fit:cover;background:#161616}
+.cats{display:flex;flex-wrap:wrap;gap:8px 16px}
+.cats label,.chk label{display:flex;flex-direction:row;align-items:center;gap:6px;color:var(--ink);font-size:15px}
+.cats input,.chk input{width:18px;height:18px}
+.chk{display:flex;flex-wrap:wrap;gap:16px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.foot{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.hint{font-size:13px;color:var(--mute);margin:0}
+code{background:#1a1a1a;padding:1px 5px}
+</style>
+</head>
+<body>
+<header>
+  <a href="../"><img src="../img/NESIAC_Symbol.png" alt="NESIAC"></a>
+  <h1>프로젝트 관리</h1>
+  <span id="dirty" class="dirty"></span>
+  <button class="pri" id="saveBtn" disabled>사이트에 저장</button>
+</header>
+<main>
+  <div id="msg"></div>
+
+  <section class="panel" id="login">
+    <div class="row">
+      <label>GitHub 토큰 <input id="tok" type="password" autocomplete="off" placeholder="github_pat_..."></label>
+      <label style="flex:0 1 260px">저장소 <input id="repo" value="NESIAC-STUDIO/nesiac-studio.github.io"></label>
+      <button class="pri" id="conn">연결</button>
+    </div>
+    <p class="hint" style="margin-top:10px">토큰은 이 브라우저에만 저장돼요. 토큰 만드는 법은 저장소의 README를 보세요. 토큰 없이 <button class="sm" id="local">미리보기로 열기</button>를 누르면 저장 없이 둘러볼 수 있어요.</p>
+  </section>
+
+  <section id="app" hidden>
+    <div class="tools">
+      <button class="pri" id="addBtn">+ 새 프로젝트</button>
+      <input id="q" type="search" placeholder="제목이나 광고주로 찾기" aria-label="검색">
+      <select id="fc" aria-label="카테고리"><option value="">전체 카테고리</option></select>
+      <span class="hint" id="cnt"></span>
+    </div>
+    <div class="list" id="list"></div>
+  </section>
+</main>
+
+<dialog id="ed">
+  <form method="dialog" id="fm">
+    <h2 id="edT">프로젝트</h2>
+    <label>유튜브 링크 <input id="fYt" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off"></label>
+    <div class="prev"><div id="fPrev" class="ph"></div><p class="hint" id="fYtNote">링크를 넣으면 썸네일과 영상이 자동으로 연결돼요.</p></div>
+    <div class="two">
+      <label>제목 <input id="fTitle" required></label>
+      <label>광고주 <input id="fClient"></label>
+      <label>연도 <input id="fYear" inputmode="numeric" maxlength="4"></label>
+      <label>주소용 이름 (slug) <input id="fSlug" placeholder="자동"></label>
+    </div>
+    <div><span class="hint">카테고리</span><div class="cats" id="fCats"></div></div>
+    <label>크레딧 (한 줄에 하나, 예: <code>Agency : VIVE STUDIOS</code>) <textarea id="fCr" rows="4"></textarea></label>
+    <label>썸네일 이미지 경로 (비워두면 유튜브 썸네일) <input id="fTh" placeholder="img/t/example.jpg"></label>
+    <div class="chk">
+      <label><input type="checkbox" id="fFeat"> 메인 화면 롤링에 넣기</label>
+      <label><input type="checkbox" id="fHid"> 사이트에서 숨기기</label>
+    </div>
+    <div class="foot"><button type="button" id="cancel">취소</button><button class="pri" id="ok" value="ok">확인</button></div>
+  </form>
+</dialog>
+
+<script>
+{
+const CATS=['Animation','VFX, New Media','Motion Graphics','R&D'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const yt=(id,q='hqdefault')=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/${q}.jpg`;
+let P=[],sha='',tok='',repo='',dirty=0,mode='',edIdx=-1;
+const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+$('#tok').value=store.get('nesiac-tok')||'';
+$('#repo').value=store.get('nesiac-repo')||$('#repo').value;
+$('#fc').innerHTML+=CATS.map(c=>`<option>${esc(c)}</option>`).join('');
+$('#fCats').innerHTML=CATS.map((c,i)=>`<label><input type="checkbox" value="${esc(c)}" id="fc${i}"> ${esc(c)}</label>`).join('');
+
+function say(t,err){$('#msg').innerHTML=t?`<div class="msg${err?' err':''}">${t}</div>`:''}
+function setDirty(n){dirty=n;$('#dirty').textContent=n?`저장 안 된 변경 ${n}건`:'';$('#saveBtn').disabled=!n||mode!=='gh'}
+addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+
+const b64dec=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+const b64enc=s=>{const b=new TextEncoder().encode(s);let o='';for(let i=0;i<b.length;i+=8192)o+=String.fromCharCode(...b.subarray(i,i+8192));return btoa(o)};
+const api=(path,opt={})=>fetch(`https://api.github.com/repos/${repo}/${path}`,{...opt,headers:{Authorization:`Bearer ${tok}`,Accept:'application/vnd.github+json',...(opt.headers||{})}});
+
+async function connect(){
+  tok=$('#tok').value.trim();repo=$('#repo').value.trim();
+  if(!tok){say('토큰을 넣어 주세요.',1);return}
+  say('불러오는 중…');
+  try{
+    const r=await api('contents/data/projects.json');
+    if(!r.ok)throw new Error(r.status===401?'토큰이 맞지 않아요.':r.status===404?'저장소나 파일을 찾을 수 없어요. 토큰 권한과 저장소 이름을 확인해 주세요.':'GitHub 오류 '+r.status);
+    const j=await r.json();sha=j.sha;P=JSON.parse(b64dec(j.content));
+    store.set('nesiac-tok',tok);store.set('nesiac-repo',repo);
+    mode='gh';start();say('');
+  }catch(e){say(esc(e.message),1)}
+}
+async function local(){
+  try{P=await (await fetch('../data/projects.json',{cache:'no-cache'})).json();mode='local';start();
+    say('미리보기 모드예요. 바꾼 내용은 사이트에 저장되지 않아요.');}catch(e){say('목록을 불러오지 못했어요.',1)}
+}
+function start(){$('#login').hidden=true;$('#app').hidden=false;setDirty(0);render()}
+$('#conn').addEventListener('click',connect);
+$('#local').addEventListener('click',local);
+
+function render(){
+  const q=$('#q').value.trim().toLowerCase(),fc=$('#fc').value;
+  const rows=P.map((p,i)=>({p,i})).filter(({p})=>(!q||(p.title+' '+p.client).toLowerCase().includes(q))&&(!fc||(p.categories||[]).includes(fc)));
+  $('#cnt').textContent=`${rows.length} / ${P.length}개 · 보이는 순서대로 사이트에 나와요`;
+  $('#list').innerHTML=rows.map(({p,i})=>{
+    const th=p.thumbnail?`../${p.thumbnail}`:p.youtube?yt(p.youtube,'mqdefault'):'';
+    return `<div class="it${p.hidden?' hid':''}" data-i="${i}">
+      ${th?`<img src="${esc(th)}" alt="" loading="lazy">`:'<div class="ph"></div>'}
+      <div><b>${esc(p.title)}</b><small>${esc(p.client)}${p.year?' · '+esc(p.year):''}</small><div>
+      ${(p.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}
+      ${p.featured?'<span class="tag f">메인 롤링</span>':''}${p.hidden?'<span class="tag">숨김</span>':''}${!p.youtube?'<span class="tag w">영상 없음</span>':''}</div></div>
+      <div class="acts">
+        <button class="sm" data-a="up" aria-label="위로">↑</button><button class="sm" data-a="down" aria-label="아래로">↓</button>
+        <button class="sm" data-a="hide">${p.hidden?'보이기':'숨기기'}</button>
+        <button class="sm" data-a="edit">편집</button><button class="sm del" data-a="del">삭제</button>
+      </div></div>`}).join('')||'<p class="hint">찾는 프로젝트가 없어요.</p>';
+}
+$('#q').addEventListener('input',render);$('#fc').addEventListener('change',render);
+$('#list').addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;const i=+b.closest('[data-i]').dataset.i,a=b.dataset.a;
+  if(a==='up'&&i>0){[P[i-1],P[i]]=[P[i],P[i-1]]}
+  else if(a==='down'&&i<P.length-1){[P[i+1],P[i]]=[P[i],P[i+1]]}
+  else if(a==='hide'){P[i].hidden=!P[i].hidden}
+  else if(a==='edit'){edit(i);return}
+  else if(a==='del'){if(b.dataset.sure){P.splice(i,1)}else{b.dataset.sure=1;b.textContent='정말 삭제?';return}}
+  else return;
+  setDirty(dirty+1);render();
+});
+
+// editor
+const ytId=s=>{s=s.trim();const m=s.match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/);return m?m[1]:/^[\w-]{11}$/.test(s)?s:''};
+const slugify=s=>s.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g,'').trim().replace(/[\s_]+/g,'-').replace(/-+/g,'-');
+function prev(){
+  const id=ytId($('#fYt').value),th=$('#fTh').value.trim();
+  const src=th?'../'+th:id?yt(id,'hqdefault'):'';
+  $('#fPrev').outerHTML=src?`<img id="fPrev" src="${esc(src)}" alt="">`:'<div id="fPrev" class="ph"></div>';
+  $('#fYtNote').textContent=$('#fYt').value&&!id?'유튜브 링크를 알아보지 못했어요. 주소를 다시 확인해 주세요.':id?`영상 ID: ${id}`:'링크를 넣으면 썸네일과 영상이 자동으로 연결돼요.';
+  return id;
+}
+$('#fYt').addEventListener('input',async()=>{
+  const id=prev();
+  if(id&&!$('#fTitle').value){try{const r=await fetch('https://www.youtube.com/oembed?format=json&url='+encodeURIComponent('https://www.youtube.com/watch?v='+id));if(r.ok){const j=await r.json();if(!$('#fTitle').value)$('#fTitle').value=j.title||''}}catch(e){}}
+});
+$('#fTh').addEventListener('input',prev);
+function edit(i){
+  edIdx=i;const p=i<0?{title:'',client:'',categories:[],youtube:'',year:String(new Date().getFullYear()),credits:['Production : NESIAC'],thumbnail:'',featured:false,hidden:false}:P[i];
+  $('#edT').textContent=i<0?'새 프로젝트':'프로젝트 편집';
+  $('#fYt').value=p.youtube?'https://www.youtube.com/watch?v='+p.youtube:'';
+  $('#fTitle').value=p.title;$('#fClient').value=p.client||'';$('#fYear').value=p.year||'';$('#fSlug').value=p.slug||'';
+  CATS.forEach((c,k)=>$('#fc'+k).checked=(p.categories||[]).includes(c));
+  $('#fCr').value=(p.credits||[]).join('\n');$('#fTh').value=p.thumbnail||'';
+  $('#fFeat').checked=!!p.featured;$('#fHid').checked=!!p.hidden;
+  prev();$('#ed').showModal();
+}
+$('#addBtn').addEventListener('click',()=>edit(-1));
+$('#cancel').addEventListener('click',()=>$('#ed').close());
+$('#fm').addEventListener('submit',e=>{
+  const id=ytId($('#fYt').value);
+  if($('#fYt').value.trim()&&!id){e.preventDefault();$('#fYt').focus();return}
+  const cats=CATS.filter((c,k)=>$('#fc'+k).checked);
+  if(!cats.length){e.preventDefault();say('카테고리를 하나 이상 골라 주세요.',1);return}
+  const old=edIdx<0?{}:P[edIdx];
+  let slug=$('#fSlug').value.trim()||slugify($('#fTitle').value)||id||'project';
+  if(P.some((p,k)=>p.slug===slug&&k!==edIdx))slug+='-'+(id||Date.now()).toString().slice(0,6).toLowerCase();
+  const p={...old,title:$('#fTitle').value.trim(),slug,client:$('#fClient').value.trim(),categories:cats,youtube:id,thumbnail:$('#fTh').value.trim(),year:$('#fYear').value.trim(),
+    credits:$('#fCr').value.split('\n').map(s=>s.trim()).filter(Boolean),featured:$('#fFeat').checked,hidden:$('#fHid').checked};
+  if(id)delete p.note;
+  if(edIdx<0)P.unshift(p);else P[edIdx]=p;
+  say('');setDirty(dirty+1);render();
+});
+
+$('#saveBtn').addEventListener('click',async()=>{
+  if(mode!=='gh')return;
+  $('#saveBtn').disabled=true;say('저장하는 중…');
+  try{
+    const r=await api('contents/data/projects.json',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:'Update projects from admin',content:b64enc(JSON.stringify(P,null,1)+'\n'),sha})});
+    if(r.status===409||r.status===422)throw new Error('다른 곳에서 먼저 저장된 내용이 있어요. 새로고침한 뒤 다시 해 주세요.');
+    if(!r.ok)throw new Error('저장하지 못했어요 (GitHub 오류 '+r.status+'). 토큰에 쓰기 권한이 있는지 확인해 주세요.');
+    sha=(await r.json()).content.sha;setDirty(0);
+    say('저장했어요. 1~2분 뒤 사이트에 반영돼요.');
+  }catch(e){say(esc(e.message),1);$('#saveBtn').disabled=false}
+});
+}
+</script>
+</body>
+</html>

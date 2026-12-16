@@ -1,0 +1,2409 @@
+[
+ {
+  "title": "Aion Eclipse",
+  "slug": "aion-eclipse",
+  "client": "NC Soft",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "oUgfUQbnMMc",
+  "thumbnail": "img/t/aion-eclipse.jpg",
+  "year": "2023",
+  "credits": [
+   "Client : NC Soft",
+   "Production : NESIAC"
+  ],
+  "featured": true,
+  "hero": "img/h/01_intro_capture.jpg",
+  "hidden": false
+ },
+ {
+  "title": "Aion Kenshiro",
+  "slug": "aion-kensiro",
+  "client": "NC Soft",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "OtmnRWN0sGo",
+  "thumbnail": "img/t/aion-kensiro.jpg",
+  "year": "2023",
+  "credits": [
+   "Client : NC Soft",
+   "Production : NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "War of Myths : THOR",
+  "slug": "war-of-myths-thor",
+  "client": "AN Games",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "RzsRbG37u9E",
+  "thumbnail": "img/t/war-of-myths-thor.jpg",
+  "year": "2023",
+  "credits": [
+   "Client : AN Games",
+   "Production : NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "War of Myths INTRO",
+  "slug": "angames-war-of-myths-intro",
+  "client": "AN Games",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "n-vWsq2tru0",
+  "thumbnail": "img/t/angames-war-of-myths-intro.jpg",
+  "year": "2023",
+  "credits": [
+   "Client : AN Games",
+   "Production : NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Frutti Dino",
+  "slug": "frutti-dino",
+  "client": "MONOVERSE",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "UxMa3sMm3oQ",
+  "thumbnail": "img/t/frutti-dino.jpg",
+  "year": "2022",
+  "credits": [
+   "Client: MONOVERSE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Laufenn Brand",
+  "slug": "laufenn-brand",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "5H4jppz8LCI",
+  "thumbnail": "img/t/laufenn-brand.jpg",
+  "year": "2022",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Elyon",
+  "slug": "elyon",
+  "client": "KRAFTON",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "q83p8D5XKlc",
+  "thumbnail": "img/t/elyon.jpg",
+  "year": "2021",
+  "credits": [
+   "Client: KRAFTON",
+   "Agency: VIVE STUDIOS",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Global Invitational S",
+  "slug": "global-invitational-s",
+  "client": "PUBG (KRAFTON)",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "TOwoo8av8AA",
+  "thumbnail": "img/t/global-invitational-s.jpg",
+  "year": "",
+  "credits": [
+   "Client: PUBG (KRAFTON)",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "MIR 4",
+  "slug": "mir-4",
+  "client": "WEMADE",
+  "categories": [
+   "Animation",
+   "R&D"
+  ],
+  "youtube": "Xn5ko54cP1M",
+  "thumbnail": "img/t/mir-4.jpg",
+  "year": "",
+  "credits": [
+   "Client: WEMADE",
+   "Directed by: ROBOT FILM",
+   "Agency: QUAKERZ",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Fortress Battle Royale",
+  "slug": "fortress-battle-royale",
+  "client": "PANGSKY",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "gKQSeAVCJNk",
+  "thumbnail": "img/t/fortress-battle-royale.jpg",
+  "year": "2020",
+  "credits": [
+   "Client: PANGSKY",
+   "Agency: BORN2C",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Kartrider Abyss",
+  "slug": "kartrider-abyss",
+  "client": "NEXON",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "6UkEXVNOBH8",
+  "thumbnail": "img/t/kartrider-abyss.jpg",
+  "year": "2019",
+  "credits": [
+   "Client: NEXON",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Lords Mobile Icarus",
+  "slug": "lords-mobile-icarus",
+  "client": "I GOT GAMES (IGG)",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "RACbpv3mo34",
+  "thumbnail": "img/t/lords-mobile-icarus.jpg",
+  "year": "2019",
+  "credits": [
+   "Client: I GOT GAMES (IGG)",
+   "Agency: BUFF",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Lords Mobile Wesley",
+  "slug": "lords-mobile-wesley",
+  "client": "I GOT GAMES (IGG)",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "YrXeWKy9-nU",
+  "thumbnail": "img/t/lords-mobile-wesley.jpg",
+  "year": "2019",
+  "credits": [
+   "Client: I GOT GAMES (IGG)",
+   "Agency: BUFF",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Kartrider GOD",
+  "slug": "kartrider-god",
+  "client": "NEXON",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "Wln3CJ67NGc",
+  "thumbnail": "img/t/kartrider-god.jpg",
+  "year": "2018",
+  "credits": [
+   "Client: NEXON",
+   "Production: NESIAC"
+  ],
+  "featured": true,
+  "hero": "img/h/hero-kartrider-god.jpg",
+  "hidden": false
+ },
+ {
+  "title": "AstroKings",
+  "slug": "astrokings",
+  "client": "AN GAMES",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "kjSYJgYlTnk",
+  "thumbnail": "img/t/astrokings.jpg",
+  "year": "2018",
+  "credits": [
+   "Client: AN GAMES",
+   "Agency: EASTER",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Lords Mobile Wesley TVC",
+  "slug": "lords-mobile-wesley-tvc",
+  "client": "I GOT GAMES (IGG)",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "4j5Hd4F9c70",
+  "thumbnail": "img/t/lords-mobile-wesley-tvc.jpg",
+  "year": "2017",
+  "credits": [
+   "Client: I GOT GAMES (IGG)",
+   "Agency: BUFF",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Lords Mobile Shane TVC",
+  "slug": "lords-mobile-shane-tvc",
+  "client": "I GOT GAMES (IGG)",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "-TjCZV1FqVc",
+  "thumbnail": "img/t/lords-mobile-shane-tvc.jpg",
+  "year": "",
+  "credits": [
+   "Client: I GOT GAMES (IGG)",
+   "Agency: BUFF",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Tera",
+  "slug": "tera",
+  "client": "NEXON",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "6IIr9QXl_0M",
+  "thumbnail": "img/t/tera.jpg",
+  "year": "",
+  "credits": [
+   "Client: NEXON",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "The Kingdom of the Winds 20th Anniversary",
+  "slug": "the-kingdom-of-the-winds-20th-anniversary",
+  "client": "NEXON",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "ER0oOMLLmUY",
+  "thumbnail": "img/t/the-kingdom-of-the-winds-20th-anniversary.jpg",
+  "year": "",
+  "credits": [
+   "Client: NEXON",
+   "Production: NESIAC"
+  ],
+  "featured": true,
+  "hero": "img/h/hero-the-kingdom-of-the-winds-20th-anniversary.jpg",
+  "hidden": false
+ },
+ {
+  "title": "Kartrider Nemo",
+  "slug": "kartrider-nemo",
+  "client": "NEXON",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "qy-hkApzem4",
+  "thumbnail": "img/t/kartrider-nemo.jpg",
+  "year": "",
+  "credits": [
+   "Client: NEXON",
+   "Production: NESIAC",
+   "Sound: CIC MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Kartrider World",
+  "slug": "kartrider-world",
+  "client": "NEXON",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "UuehKT7ZEqc",
+  "thumbnail": "img/t/kartrider-world.jpg",
+  "year": "",
+  "credits": [
+   "Client: NEXON",
+   "Production: NESIAC",
+   "Sound: MIGHTY MOUTH"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Guild of Honor",
+  "slug": "guild-of-honor",
+  "client": "NETMARBLE",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "FngYj1ccmio",
+  "thumbnail": "img/t/guild-of-honor.jpg",
+  "year": "",
+  "credits": [
+   "Client: NETMARBLE",
+   "Production: NESIAC",
+   "Sound: MIGHTY MOUTH"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Mix Master LeoKan",
+  "slug": "mix-master-leokan",
+  "client": "SUNWOO Inc",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "A0GrwVXxC2c",
+  "thumbnail": "img/t/mix-master-leokan.jpg",
+  "year": "",
+  "credits": [
+   "Client: SUNWOO Inc",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Mix Master DinoKing",
+  "slug": "mix-master-dinoking",
+  "client": "SUNWOO Inc",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "sceq8Pjrk2s",
+  "thumbnail": "img/t/mix-master-dinoking.jpg",
+  "year": "",
+  "credits": [
+   "Client: SUNWOO Inc",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Born Survivor Battlegrounds",
+  "slug": "born-survivor",
+  "client": "PUBG (KRAFTON)",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "a9Uxecwejsw",
+  "thumbnail": "img/t/born-survivor.jpg",
+  "year": "2021",
+  "credits": [
+   "Client: PUBG (KRAFTON)",
+   "Co-Production: VIVE STUDIOS"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Ready for Any Weather, Any Season",
+  "slug": "it-is-nhsde-3akh4-t9ghr-scpm3-42yg9",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "VFX, New Media",
+   "R&D"
+  ],
+  "youtube": "xq_rH9u5fCE",
+  "thumbnail": "img/t/it-is-nhsde-3akh4-t9ghr-scpm3-42yg9.jpg",
+  "year": "2022",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Co-Production: SPACE MONSTER CONTENTS",
+   "CG Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "VFX Reel",
+  "slug": "nesiac-vfx-reel",
+  "client": "NESIAC",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "2cN86JW-pcE",
+  "thumbnail": "img/t/nesiac-vfx-reel.jpg",
+  "year": "",
+  "credits": [
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "TUCSON Beyond Drive",
+  "slug": "tucson",
+  "client": "HYUNDAI",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "VwnLyc4mTao",
+  "thumbnail": "img/t/tucson.jpg",
+  "year": "2020",
+  "credits": [
+   "Client : HYUNDAI Tucson",
+   "Production : NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "CES",
+  "slug": "lg-ces",
+  "client": "LG Display",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "4sw2HKRzPPM",
+  "thumbnail": "img/t/lg-ces.jpg",
+  "year": "2019",
+  "credits": [
+   "Client : LG DISPLAY",
+   "Production : NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Audi A5 Sportback VR 360",
+  "slug": "audi-a5-sportback-vr-360",
+  "client": "AUDI",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "U6Z2bN_QO5A",
+  "thumbnail": "img/t/audi-a5-sportback-vr-360.jpg",
+  "year": "",
+  "credits": [
+   "Client: AUDI",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Time Machine",
+  "slug": "time-machine",
+  "client": "ASTANA EXPO 2017",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "A285U8idUIY",
+  "thumbnail": "img/t/time-machine.jpg",
+  "year": "",
+  "credits": [
+   "Client: ASTANA EXPO 2017",
+   "Agency: DIGITAL IDEA",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Theme Pavilion Intro",
+  "slug": "theme-pavilion-intro",
+  "client": "ASTANA EXPO 2017",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "fQCUY5Udwvc",
+  "thumbnail": "img/t/theme-pavilion-intro.jpg",
+  "year": "",
+  "credits": [
+   "Client: ASTANA EXPO 2017",
+   "Agency: DIGITAL IDEA",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Hyundai NDE Sales Process",
+  "slug": "hyundai-nde-sales-process",
+  "client": "HYUNDAI",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "L85pHk8BFrg",
+  "thumbnail": "img/t/hyundai-nde-sales-process.jpg",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: SUBMARINE Y",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "UHD TV",
+  "slug": "uhd-tv",
+  "client": "LG",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "28lodWmawDA",
+  "thumbnail": "img/t/uhd-tv.jpg",
+  "year": "",
+  "credits": [
+   "Agency: SEOUL VISION",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Bravia",
+  "slug": "sony-bravia",
+  "client": "SONY",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "jzznsfyLW0A",
+  "thumbnail": "img/t/sony-bravia.jpg",
+  "year": "",
+  "credits": [
+   "Client: SONY",
+   "Production: NESIAC / INYOUNG COMMUNICATION"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "RA43",
+  "slug": "ra43",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "zYuiom-ctqY",
+  "thumbnail": "img/t/ra43.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "iON IK01",
+  "slug": "ion-ik01",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "wgR01lThX8Y",
+  "thumbnail": "img/t/ion-ik01.jpg",
+  "year": "2022",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "SUV Product Line-Up",
+  "slug": "suv-product-line-up",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "mImaTMfgHIk",
+  "thumbnail": "img/t/suv-product-line-up.jpg",
+  "year": "2021",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Dynapro XT RC10",
+  "slug": "dynapro-xt-rc10",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "cs7o8r2787Y",
+  "thumbnail": "img/t/dynapro-xt-rc10.jpg",
+  "year": "2021",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Casper Digital Showroom",
+  "slug": "casper-digital-showroom",
+  "client": "HYUNDAI MOTOR COMPANY",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "PSZR1TOwYco",
+  "thumbnail": "img/t/casper-digital-showroom.jpg",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI MOTOR COMPANY",
+   "Produced by: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Ventus S2 evo Z K129",
+  "slug": "ventus-s2-evo-z-k129",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "t40sNQ4lkgI",
+  "thumbnail": "img/t/ventus-s2-evo-z-k129.jpg",
+  "year": "2021",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Vantra Trailer ST01 & TH31",
+  "slug": "vantra-trailer-st01-th31",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "IeYsu145LII",
+  "thumbnail": "img/t/vantra-trailer-st01-th31.jpg",
+  "year": "2021",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Smart Flex AH51 & DH51",
+  "slug": "smart-flex-ah51-dh51",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "AN4gASNauLw",
+  "thumbnail": "img/t/smart-flex-ah51-dh51.jpg",
+  "year": "2021",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Ventus S2 AS H462",
+  "slug": "ventus-s2-as-h462",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "O6AtGOWwpf8",
+  "thumbnail": "img/t/ventus-s2-as-h462.jpg",
+  "year": "2021",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Smart AR HMD",
+  "slug": "smart-ar-hmd",
+  "client": "MODEL SOLUTION",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "bJG5q5SP6fg",
+  "thumbnail": "img/t/smart-ar-hmd.jpg",
+  "year": "",
+  "credits": [
+   "Client: MODEL SOLUTION",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Mobility with AR",
+  "slug": "mobility-with-ar",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "b_TPL68SahY",
+  "thumbnail": "img/t/mobility-with-ar.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Kinergy 4S2 H750",
+  "slug": "kinergy-4s2-h750",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "DFLsrKAd9Ps",
+  "thumbnail": "img/t/kinergy-4s2-h750.jpg",
+  "year": "2020",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Winter i*cept evo3 W330",
+  "slug": "winter-icept-evo3-w330",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "i0a0T33pnK8",
+  "thumbnail": "img/t/winter-icept-evo3-w330.jpg",
+  "year": "2020",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "L'Love",
+  "slug": "llove",
+  "client": "L'LOVE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "N7n_DLUNO5w",
+  "thumbnail": "img/t/llove.jpg",
+  "year": "2020",
+  "credits": [
+   "Client: L'LOVE (BY O&O INTERNATIONAL)",
+   "Agency: WONDERBRAND",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "iRunner",
+  "slug": "irunner",
+  "client": "iRUNNER",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "ZCSmKE4tCMY",
+  "thumbnail": "img/t/irunner.jpg",
+  "year": "",
+  "credits": [
+   "Client: iRUNNER",
+   "Directed by: HWAIU (Young-gon, Cho)",
+   "Agency: LUCY CREATE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Winguard Snow G3",
+  "slug": "winguard-snow-g3",
+  "client": "NEXEN TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "Qy-OIALA37Q",
+  "thumbnail": "img/t/winguard-snow-g3.jpg",
+  "year": "2019",
+  "credits": [
+   "Client: NEXEN TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Shift Drone",
+  "slug": "shift-drone",
+  "client": "THIS IS ENGINEERING",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "fQ8VWTUh2a0",
+  "thumbnail": "img/t/shift-drone.jpg",
+  "year": "2019",
+  "credits": [
+   "Client: THIS IS ENGINEERING",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Gaming SSDs",
+  "slug": "ssd-for-gaming",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "x2mDtQdp8Mc",
+  "thumbnail": "img/t/ssd-for-gaming.jpg",
+  "year": "2019",
+  "credits": [
+   "Client: SAMSUNG",
+   "Agency: D.FY",
+   "Production: NESIAC",
+   "Sound: NEWSTORY"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Z-SSD",
+  "slug": "samsung-zssd",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "GYnxIyVd7wg",
+  "thumbnail": "img/t/samsung-zssd.jpg",
+  "year": "2018",
+  "credits": [
+   "Client: SAMSUNG",
+   "Agency: D.FY",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "N'Fera Sport Tire",
+  "slug": "nfera-sport-tire",
+  "client": "NEXEN TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "7_5k1JPpm4k",
+  "thumbnail": "img/t/nfera-sport-tire.jpg",
+  "year": "",
+  "credits": [
+   "Client: NEXEN TIRE",
+   "Directed by: YONGGAMHAN PRODUCTION",
+   "Production: NESIAC",
+   "Sound: NEWSTORY"
+  ],
+  "featured": true,
+  "hero": "img/h/hero-nfera-sport-tire.jpg",
+  "hidden": false
+ },
+ {
+  "title": "Smartec",
+  "slug": "smartec",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "6x6xjBGWY5g",
+  "thumbnail": "img/t/smartec.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC",
+   "Sound: ONTRACK MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Connect to the Connected World",
+  "slug": "design-innovation-connect-to-the-connected-world",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "BwUkXsLSvM0",
+  "thumbnail": "img/t/design-innovation-connect-to-the-connected-world.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Laufenn",
+  "slug": "laufenn",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "FWtyVlm0HPA",
+  "thumbnail": "img/t/laufenn.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC",
+   "Sound: ONTRACK MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Navy 1942",
+  "slug": "navy-1942",
+  "client": "SINCETIMES",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "XVWGieXQq0E",
+  "thumbnail": "img/t/navy-1942.jpg",
+  "year": "",
+  "credits": [
+   "Client: SINCETIMES",
+   "Agency: BUFF",
+   "Production: NESIAC",
+   "Sound: MIGHTY MOUTH"
+  ],
+  "featured": true,
+  "hero": "img/h/hero-navy-1942.jpg",
+  "hidden": false
+ },
+ {
+  "title": "Genesis Performance Safety",
+  "slug": "genesis-performance-safety",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "9NNqudCOSeE",
+  "thumbnail": "img/t/genesis-performance-safety.jpg",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: SUBMARINE Y",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Genesis Convenience Info",
+  "slug": "genesis-convenience-info",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "9BJWCRthpN4",
+  "thumbnail": "img/t/genesis-convenience-info.jpg",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: SUBMARINE Y",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "TBR",
+  "slug": "tbr",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "zPLOlAsAURU",
+  "thumbnail": "img/t/tbr.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Battery",
+  "slug": "battery",
+  "client": "SAMSUNG SDI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "iNeUw2zVjvw",
+  "thumbnail": "img/t/battery.jpg",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG SDI",
+   "Agency: DOES INTERACTIVE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "CES",
+  "slug": "ces",
+  "client": "LG DISPLAY",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "sKxEPyJ5ujI",
+  "thumbnail": "img/t/ces.jpg",
+  "year": "2015",
+  "credits": [
+   "Client: LG DISPLAY",
+   "Agency: 2I DIGITAL",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "A Great Challenge for a Great Change",
+  "slug": "a-great-challenge-for-a-great-change",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "ObOx47CQ1tI",
+  "thumbnail": "img/t/a-great-challenge-for-a-great-change.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC",
+   "FX: FXONE",
+   "Sound: NEWSTORY",
+   "*Won 2014 Red Dot Design Award"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Elantra Interior",
+  "slug": "elantra-interior",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "IQ7y9AfDfsQ",
+  "thumbnail": "img/t/elantra-interior.jpg",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: WORLD COMMUNICATION",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Vacuum Cleaner",
+  "slug": "vacuum-cleaner",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "t_mOAqvGv-o",
+  "thumbnail": "img/t/vacuum-cleaner.jpg",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Agency: SWITCH",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Hera Homme",
+  "slug": "hera-homme",
+  "client": "AMOREPACIFIC",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "uK-K4VGbkgM",
+  "thumbnail": "img/t/hera-homme.jpg",
+  "year": "",
+  "credits": [
+   "Client: AMOREPACIFIC",
+   "Agency: SEOUL VISIONS",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Tucson IX35",
+  "slug": "tucson-ix35",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "xtNXg4yKML4",
+  "thumbnail": "img/t/tucson-ix35.jpg",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: SUBMARINE Y",
+   "Production: NESIAC",
+   "Sound: ONTRACK MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Tucson IX35 Style",
+  "slug": "tucson-ix35-style",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "7aKcDbYSUUw",
+  "thumbnail": "img/t/tucson-ix35-style.jpg",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: SUBMARINE Y",
+   "Production: NESIAC",
+   "Sound: ONTRACK MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Tucson IX35 Interior",
+  "slug": "tucson-ix35-interior",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "c1G2hrS4a2A",
+  "thumbnail": "img/t/tucson-ix35-interior.jpg",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: SUBMARINE Y",
+   "Production: NESIAC",
+   "Sound: ONTRACK MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Masters",
+  "slug": "masters",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "iZgOYUKlohA",
+  "thumbnail": "img/t/masters.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Future Tires",
+  "slug": "future-tires",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "P0_LtX5OHPE",
+  "thumbnail": "img/t/future-tires.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC",
+   "Sound: ONTRACK MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Making of N'Fera Sport Tire",
+  "slug": "making-of-nexen-nfera-sport-tire",
+  "client": "NEXEN TIRE",
+  "categories": [
+   "R&D"
+  ],
+  "youtube": "e7AW17axtCU",
+  "thumbnail": "img/t/making-of-nexen-nfera-sport-tire.jpg",
+  "year": "2018",
+  "credits": [
+   "Client: NEXEN TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Tire CGI Reel",
+  "slug": "tire-cgi-reel",
+  "client": "HANKOOK TIRE and More",
+  "categories": [
+   "R&D"
+  ],
+  "youtube": "X8AseamChGQ",
+  "thumbnail": "img/t/tire-cgi-reel.jpg",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE and More",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "ChaChaCha 2",
+  "slug": "chachacha-2",
+  "client": "NESIAC",
+  "categories": [
+   "R&D"
+  ],
+  "youtube": "dhWizCUWIZk",
+  "thumbnail": "img/t/chachacha-2.jpg",
+  "year": "",
+  "credits": [
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "Gunz 2",
+  "slug": "gunz-2",
+  "client": "NETMARBLE",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: NETMARBLE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video iPOMb594bas is private or deleted"
+ },
+ {
+  "title": "Kartrider Black",
+  "slug": "kartrider-black",
+  "client": "NEXON",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: NEXON",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video iLy3kvQdPB0 is private or deleted"
+ },
+ {
+  "title": "GoGoXing",
+  "slug": "gogoxing",
+  "client": "GAME HIGH",
+  "categories": [
+   "Animation"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: GAME HIGH",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video 0T6NsWt7SRw is private or deleted"
+ },
+ {
+  "title": "Lonely Enough to Love",
+  "slug": "lonely-enough-to-love",
+  "client": "MBC EVERY1",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: MBC EVERY1",
+   "VFX: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video OMVJXaRPmqI is private or deleted"
+ },
+ {
+  "title": "Centellian24 Madeca Ampoule",
+  "slug": "centellian24-madeca-ampoule",
+  "client": "DONGKOOK PHARMACEUTICAL",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "2019",
+  "credits": [
+   "Client: DONGKOOK PHARMACEUTICAL",
+   "Agency: STUDIO 3E",
+   "3D CG Production, Compositing: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video -s4npylKZPE is private or deleted"
+ },
+ {
+  "title": "Future Lifestyle",
+  "slug": "future-lifestyle",
+  "client": "SAMSUNG",
+  "categories": [
+   "VFX, New Media"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Agency: FEVER",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video UG_E4ihRE6I is private or deleted"
+ },
+ {
+  "title": "K117A",
+  "slug": "k117a",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video 3VH43XVo-mU is private or deleted"
+ },
+ {
+  "title": "K120",
+  "slug": "k120",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video kM369rd_js8 is private or deleted"
+ },
+ {
+  "title": "Dynapro HP2 RA33",
+  "slug": "dynapro-hp2-ra33",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC",
+   "Sound: ONTRACK MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video OlGReQaEjqY is private or deleted"
+ },
+ {
+  "title": "Bubble Shot",
+  "slug": "bubble-shot",
+  "client": "SAMSUNG SDI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG SDI",
+   "Agency: DOES INTERACTIVE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false
+ },
+ {
+  "title": "DX75 DX120",
+  "slug": "dx75-dx120",
+  "client": "DOOSAN INFRACORE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: DOOSAN INFRACORE",
+   "Agency: ORICOM",
+   "Production: NESIAC",
+   "Sound: ONTRACK MEDIA"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video Qlez3VMcnak is private or deleted"
+ },
+ {
+  "title": "Elantra",
+  "slug": "elantra",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: WORLD COMMUNICATION",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video 8RNyzNMtOrs is private or deleted"
+ },
+ {
+  "title": "Ventus Noble 2",
+  "slug": "ventus-noble-2",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video HvTWYsT6C9E is private or deleted"
+ },
+ {
+  "title": "Hyundai Able",
+  "slug": "hyundai-able",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: SIXTY BLUE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video lQU6x411j28 is private or deleted"
+ },
+ {
+  "title": "Car Chase",
+  "slug": "car-chase",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video oM6yoDVmd_Y is private or deleted"
+ },
+ {
+  "title": "K9",
+  "slug": "k9",
+  "client": "KIA",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: KIA",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video HI3dzCU8gs4 is private or deleted"
+ },
+ {
+  "title": "New Soul",
+  "slug": "kia-new-soul",
+  "client": "KIA",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: KIA",
+   "Agency: SUYOIL",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video 7dMTDBWlnpI is private or deleted"
+ },
+ {
+  "title": "Optima K7",
+  "slug": "optima-k7",
+  "client": "KIA",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: KIA",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video FVtdosS5Wrk is private or deleted"
+ },
+ {
+  "title": "Genesis Coupe",
+  "slug": "genesis-coupe",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: WORLD COMMUNICATION",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video mJt-b-X3lPE is private or deleted"
+ },
+ {
+  "title": "Santafe DM",
+  "slug": "santafe-dm",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video PSePethJZSY is private or deleted"
+ },
+ {
+  "title": "MAMA Awards",
+  "slug": "mama-awards",
+  "client": "CJ ENM",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: CJ ENM",
+   "Agency: MNET",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video AqmrT8nbf8U is private or deleted"
+ },
+ {
+  "title": "ZX Notebook 9 Series",
+  "slug": "zx-notebook-9-series",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Agency: D.FY",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video LzV8taedwgs is private or deleted"
+ },
+ {
+  "title": "Oceans",
+  "slug": "oceans",
+  "client": "INSPIRED",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Agency: D.TRIBE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video C4IBU9RTaHY is private or deleted"
+ },
+ {
+  "title": "Avante Hero",
+  "slug": "avante-hero",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: FISHING TREE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video l_ijOvnktbA is private or deleted"
+ },
+ {
+  "title": "K5",
+  "slug": "k5",
+  "client": "KIA",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: KIA",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video _P73x-IxrWU is private or deleted"
+ },
+ {
+  "title": "Tosca",
+  "slug": "tosca",
+  "client": "GM DAEWOO",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: GM DAEWOO",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video m9YPyv-quTE is private or deleted"
+ },
+ {
+  "title": "Sonata YF",
+  "slug": "sonata-yf",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video jCKBpE5PLuY is private or deleted"
+ },
+ {
+  "title": "Sportage R",
+  "slug": "sportage-r",
+  "client": "KIA",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: KIA",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video FDQaET8-rsI is private or deleted"
+ },
+ {
+  "title": "Sonata F24",
+  "slug": "sonata-f24",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: FISHING TREE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video iN_7EDu2IrE is private or deleted"
+ },
+ {
+  "title": "Genesis Experience",
+  "slug": "genesis-experience",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video rkzO1Ip_zdg is private or deleted"
+ },
+ {
+  "title": "Samsung Jet",
+  "slug": "samsung-jet",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Agency: D.STRICT",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video KYy2SUHOWDA is private or deleted"
+ },
+ {
+  "title": "Eco Heating System",
+  "slug": "eco-heating-system",
+  "client": "SAMSUNG SDI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG SDI",
+   "Agency: FISHING TREE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video 5DNtznHMdks is private or deleted"
+ },
+ {
+  "title": "Motor",
+  "slug": "motor",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: VINYL",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video KUbnRg-LTyc is private or deleted"
+ },
+ {
+  "title": "Family",
+  "slug": "family",
+  "client": "TOYOTA",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: TOYOTA",
+   "Agency: DIGITAL OASIS",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video zUI5w8MXiuE is private or deleted"
+ },
+ {
+  "title": "X420",
+  "slug": "x420",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video mvg1o2WxUDs is private or deleted"
+ },
+ {
+  "title": "Kumho Tires",
+  "slug": "kumho-tires",
+  "client": "KUMHO TIRES",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: KUMHO TIRES",
+   "Agency: FISHING TREE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video vw5uEfTZgBU is private or deleted"
+ },
+ {
+  "title": "Main Cars",
+  "slug": "main-cars",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: VINYL",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video vSsp2WemmnE is private or deleted"
+ },
+ {
+  "title": "Winter i*cept",
+  "slug": "winter-icept",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video clqc59OEA5g is private or deleted"
+ },
+ {
+  "title": "Soul",
+  "slug": "soul",
+  "client": "KIA",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: KIA",
+   "Agency: IDEA PICNIC",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video qkQB2w24Arw is private or deleted"
+ },
+ {
+  "title": "Optimo4S",
+  "slug": "optimo4s",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video GketSw7zOxc is private or deleted"
+ },
+ {
+  "title": "Blooming Park",
+  "slug": "blooming-park",
+  "client": "BLOOMING PARK",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: BLOOMING PARK",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video hLpViHmTQm4 is private or deleted"
+ },
+ {
+  "title": "Refrigerator",
+  "slug": "refrigerator",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video ry-AOcqIVTc is private or deleted"
+ },
+ {
+  "title": "Air Conditioner",
+  "slug": "air-conditioner",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Production: NESIAC",
+   "Agency: FISHING TREE"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video emqzf9P1CMk is private or deleted"
+ },
+ {
+  "title": "Genesis Forte",
+  "slug": "genesis-forte",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video fQ1baf2Ia8E is private or deleted"
+ },
+ {
+  "title": "Genesis",
+  "slug": "genesis",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: VINYL",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video wTbywi6b7_o is private or deleted"
+ },
+ {
+  "title": "Omnia Intro",
+  "slug": "omnia-intro",
+  "client": "SAMSUNG",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: SAMSUNG",
+   "Agency: D.STRICT",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video wxnDMAClmbQ is private or deleted"
+ },
+ {
+  "title": "Ventus V12 Evo",
+  "slug": "ventus-v12-evo",
+  "client": "HANKOOK TIRE",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HANKOOK TIRE",
+   "Agency: FEVER",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video jBvJISzY8z8 is private or deleted"
+ },
+ {
+  "title": "Veracruz Free",
+  "slug": "veracruz-free",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: VINYL",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video 51MM1eEYsnw is private or deleted"
+ },
+ {
+  "title": "Veracruz",
+  "slug": "veracruz",
+  "client": "HYUNDAI",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: HYUNDAI",
+   "Agency: D.STRICT",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video OTNJSXVYCAI is private or deleted"
+ },
+ {
+  "title": "Overdrive",
+  "slug": "overdrive",
+  "client": "NESIAC",
+  "categories": [
+   "Motion Graphics"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video hKv7XX7pSGU is private or deleted"
+ },
+ {
+  "title": "Supercar",
+  "slug": "supercar",
+  "client": "NESIAC R&D",
+  "categories": [
+   "R&D"
+  ],
+  "youtube": "",
+  "thumbnail": "",
+  "year": "",
+  "credits": [
+   "Client: None",
+   "Production: NESIAC"
+  ],
+  "featured": false,
+  "hero": "",
+  "hidden": false,
+  "note": "YouTube video 5Uyt-Ghwep0 is private or deleted"
+ }
+]
