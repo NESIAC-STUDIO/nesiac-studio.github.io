@@ -195,9 +195,16 @@ dialog h3{font-size:clamp(22px,2.6vw,32px);margin-bottom:12px}
 dialog dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:15px}
 dialog dt{color:var(--mute)}
 dialog dd{margin:0}
-dialog .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:#000b;color:var(--ink);font-size:24px;cursor:pointer;z-index:2}
+dialog .x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;color:#fff;cursor:pointer;z-index:2;filter:drop-shadow(0 1px 3px #000c)}
+dialog .x::before,dialog .x::after{content:"";position:absolute;left:12px;right:12px;top:21px;height:2px;background:currentColor;transform:rotate(45deg)}
+dialog .x::after{transform:rotate(-45deg)}
+dialog .x:hover,dialog .x:focus-visible{color:var(--acc);outline:none}
+.arw{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;color:var(--ink);transition:color .2s,transform .2s}
+.arw svg{width:26px;height:16px}
+.arw:hover,.arw:focus-visible{color:var(--acc)}
+#dPrev:hover{transform:translateX(-3px)}#dNext:hover{transform:translateX(3px)}
 dialog .note{font-size:14px;color:var(--mute);margin-top:14px}
-dialog .nav2{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+dialog .nav2{display:flex;gap:4px;margin:12px 0 0 -10px}
 @media(max-width:700px){dialog .body{grid-template-columns:minmax(0,1fr)}}
 
 /* scroll reveal */
@@ -362,10 +369,10 @@ html.rv .rvl.in{opacity:1;transform:none}
 </footer>
 
 <dialog id="dlg" aria-labelledby="dT">
-  <button class="x" id="dX" aria-label="Close">×</button>
+  <button class="x" id="dX" aria-label="Close"></button>
   <div class="media" id="dM"></div>
   <div class="body">
-    <div><div class="cat" id="dC"></div><h3 id="dT"></h3><div class="nav2"><button class="sk" id="dPrev"><span>← Prev</span></button><button class="sk" id="dNext"><span>Next →</span></button></div></div>
+    <div><div class="cat" id="dC"></div><h3 id="dT"></h3><div class="nav2"><button class="arw" id="dPrev" aria-label="Previous project"><svg viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M25 8H2M9 1L2 8l7 7"/></svg></button><button class="arw" id="dNext" aria-label="Next project"><svg viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 8h23M17 1l7 7-7 7"/></svg></button></div></div>
     <div><dl id="dL"></dl><p class="note" id="dN"></p></div>
   </div>
 </dialog>
