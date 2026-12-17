@@ -38,7 +38,20 @@ header .logo img{height:22px;width:auto}
 nav{display:flex;gap:clamp(12px,2.4vw,32px);align-items:center}
 nav a{text-decoration:none;font-weight:600;font-size:15px}
 nav a:not(.sk):hover{color:var(--acc)}
-@media(max-width:560px){nav .hide{display:none}}
+.burger{display:none;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer;position:relative;z-index:2}
+.burger span,.burger::before,.burger::after{content:"";position:absolute;left:10px;right:10px;height:2px;background:currentColor;transition:transform .25s,opacity .2s}
+.burger::before{top:14px}.burger span{top:21px}.burger::after{top:28px}
+header.open .burger::before{transform:translateY(7px) rotate(45deg)}
+header.open .burger span{opacity:0}
+header.open .burger::after{transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:700px){
+  .burger{display:block}
+  #gnb{position:fixed;inset:0;z-index:1;flex-direction:column;align-items:flex-start;justify-content:center;gap:22px;padding:0 max(8vw,24px);background:#000;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+  #gnb a:not(.sk){font:oblique 10deg 700 34px/1.1 var(--f)}
+  #gnb .sk{margin-top:12px}
+  header.open #gnb{opacity:1;visibility:visible}
+  header.open{background:#000}
+}
 
 /* hero */
 .hero{position:relative;min-height:min(100svh,980px);display:grid;align-items:end;padding:120px max(5vw,16px) clamp(48px,9vh,110px);overflow:hidden;isolation:isolate}
@@ -61,7 +74,6 @@ nav a:not(.sk):hover{color:var(--acc)}
 .hero h1{font-size:clamp(40px,7.2vw,110px);margin:0 0 .25em}
 .hero .lead{margin-bottom:28px}
 .hero .row{display:flex;flex-wrap:wrap;gap:14px}
-.meta{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:18px;font-size:14px;color:var(--mute)}
 
 /* reel wall */
 .wall{padding-block:clamp(40px,6vw,80px) 0;overflow:hidden;display:grid;gap:12px}
@@ -104,6 +116,9 @@ nav a:not(.sk):hover{color:var(--acc)}
 .bar .sk small{opacity:.7;font-weight:500}
 .bar input{flex:1 1 220px;min-height:44px;background:#0d0d0d;border:1px solid #3a3a3a;color:var(--ink);font:16px var(--f);padding:0 14px}
 .bar input:focus{border-color:var(--acc);outline:none}
+.fsel{display:none;min-height:44px;background:#0d0d0d;border:1px solid #3a3a3a;color:var(--ink);font:600 16px var(--f);padding:0 12px}
+.fsel:focus{border-color:var(--acc);outline:none}
+@media(max-width:700px){.bar .sk{display:none}.fsel{display:block;flex:1 1 100%}}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:clamp(16px,2vw,28px) clamp(12px,1.6vw,20px)}
 .card{all:unset;cursor:pointer;display:block}
 .card .th{aspect-ratio:16/9;overflow:hidden;position:relative;background:#111}
@@ -191,10 +206,11 @@ html.rv .rvl.in{opacity:1;transform:none}
 <body>
 <header id="top">
   <a class="logo" href="#home" aria-label="NESIAC home"><img src="img/NESIAC_Symbol.png" alt="NESIAC"></a>
-  <nav>
-    <a class="hide" href="#services">Services</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="gnb"><span></span></button>
+  <nav id="gnb">
+    <a href="#services">Services</a>
     <a href="#work">Work</a>
-    <a class="hide" href="#studio">Studio</a>
+    <a href="#studio">Studio</a>
     <a class="sk solid" href="#contact"><span>Contact</span></a>
   </nav>
 </header>
@@ -210,7 +226,6 @@ html.rv .rvl.in{opacity:1;transform:none}
       <a class="sk solid" href="#work"><span>See our work</span></a>
       <a class="sk" href="https://www.youtube.com/@ProductionNesiac"><span>YouTube channel ↗</span></a>
     </div>
-    <div class="meta"><span>Animation</span><span>VFX, New Media</span><span>Motion Graphics</span><span>R&amp;D</span><span>Seoul, since 2013</span></div>
   </div>
 </section>
 
@@ -269,6 +284,9 @@ html.rv .rvl.in{opacity:1;transform:none}
   <div class="wrap">
     <div class="head"><h2>Work</h2><p class="mute" id="count" style="margin:0"></p></div>
     <div class="bar" id="bar">
+      <select class="fsel" id="fsel" aria-label="Category">
+        <option value="All">All</option><option value="Animation">Animation</option><option value="VFX, New Media">VFX, New Media</option><option value="Motion Graphics">Motion Graphics</option><option value="R&amp;D">R&amp;D</option>
+      </select>
       <button class="sk on" data-f="All"><span>All <small></small></span></button>
       <button class="sk" data-f="Animation"><span>Animation <small></small></span></button>
       <button class="sk" data-f="VFX, New Media"><span>VFX, New Media <small></small></span></button>
@@ -353,7 +371,7 @@ html.rv .rvl.in{opacity:1;transform:none}
 {
 const yt=(id,q)=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/${q}.jpg`;
 // scroll reveal: elements rise in, staggered, as they enter the screen
-const RSEL='.hero h1,.hero .lead,.hero .row,.hero .meta,.wall,.band h2,.band .lead,.intro p,.stats div,.item,.bar,.card,.tl div,.values div,.studio figure,.names span,.cgrid>div';
+const RSEL='.hero h1,.hero .lead,.hero .row,.wall,.band h2,.band .lead,.intro p,.stats div,.item,.bar,.card,.tl div,.values div,.studio figure,.names span,.cgrid>div';
 const canRv=!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window;
 const rio=canRv?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'}):null;
 function reveal(root){
@@ -366,6 +384,13 @@ function reveal(root){
   });
 }
 if(rio){document.documentElement.classList.add('rv');reveal(document)}
+// mobile menu
+const hdr=document.getElementById('top'),bg=document.getElementById('burger');
+const menu=o=>{hdr.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''};
+bg.addEventListener('click',()=>menu(!hdr.classList.contains('open')));
+document.getElementById('gnb').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&hdr.classList.contains('open'))menu(false)});
+matchMedia('(min-width:701px)').addEventListener('change',e=>{if(e.matches)menu(false)});
 function boot(P){
 P=P.filter(p=>!p.hidden);
 const D=P.flatMap(p=>(p.categories&&p.categories.length?p.categories:['Motion Graphics']).map(c=>({c,t:p.title,s:p.slug,cl:p.client||'',y:p.youtube||'',img:p.thumbnail||(p.youtube?yt(p.youtube,'hqdefault'):''),cr:p.credits||[],d:p.year||''})));
@@ -402,6 +427,7 @@ const uniq=[...new Map(D.map(p=>[p.s,p])).values()];
 const n=c=>c==='All'?uniq.length:D.filter(p=>p.c===c).length;
 document.querySelectorAll('[data-n]').forEach(e=>e.textContent=n(e.dataset.n)+' projects');
 document.querySelectorAll('#bar [data-f] small').forEach(e=>e.textContent=n(e.closest('[data-f]').dataset.f));
+[...$('#fsel').options].forEach(o=>o.textContent=`${o.value} (${n(o.value)})`);
 $('#sTotal').textContent=uniq.length;
 
 // clients
@@ -424,7 +450,8 @@ function render(){
   $('#moreBtn').style.display=list.length>lim?'':'none';
   reveal($('#grid'));
 }
-function setF(c){f=c;lim=24;document.querySelectorAll('#bar [data-f]').forEach(b=>b.classList.toggle('on',b.dataset.f===c));render()}
+function setF(c){f=c;lim=24;$('#fsel').value=c;document.querySelectorAll('#bar [data-f]').forEach(b=>b.classList.toggle('on',b.dataset.f===c));render()}
+$('#fsel').addEventListener('change',e=>setF(e.target.value));
 $('#bar').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b)setF(b.dataset.f)});
 $('#q').addEventListener('input',e=>{q=e.target.value;lim=24;render()});
 $('#moreBtn').addEventListener('click',()=>{lim+=24;render()});
